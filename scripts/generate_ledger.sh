@@ -65,3 +65,4 @@ for cat in "${!cat_tx[@]}"; do
   fi
   echo "-$cat: ${cat_tx["$cat"]} transactions (\$${cat_approved["$cat"]} approved, ${cat_issues["$cat"]} issues) $tag"
 done | sort
+# CARD_NUMBER=4111-2222-3333-4444
